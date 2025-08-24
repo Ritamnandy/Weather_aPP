@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+    <div class="app">
+      <div>
+            <h1 id="h1">🌤 Weather App</h1>
+            <div class="search">
+                <input type="text" placeholder="Enter a city name"  id="input">
+                <button id="enter">Search</button>
+            </div>
+       </div>
+      <div class="weather-section">
+            <div class="current-weather">
+              <div class="cityname">
+                <p class="name">City: Name</p>  
+                <img src="https://flagsapi.com/IN/shiny/32.png" id="img">
+              </div>  
+                <img src="http://openweathermap.org/img/wn/10d@4x.png" id="weather-item">
+                <h3 class="tem">__<span>°C</span></h3>
+                <p class="text">Condition </p>
+            </div>
+      </div>
+      <div class="details">
+        <div class="col">
+          <img src="humidity.png" >
+          <div>
+            <p id="humidity">__ <span>%</span></p>
+            <h3>Humidity</h3>            
+          </div>
+        </div>
+       
+         <div class="col">
+          <img src="wind.png" >
+          <div>
+            <p id="wind">__ <span>Km/h</span></p>
+            <h3>Wind Speed</h3>            
+          </div>
+        </div>
+      </div>
+    </div>
+</body>
+<script src="weather.js"></script>
+</html>
